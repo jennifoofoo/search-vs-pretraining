@@ -30,12 +30,14 @@ there after 5 configs (p = 0.006), at 3 and 10 it is borderline, later nothing.
 
 ![race](results/race.png)
 
-where the gap is biggest (`results/gap.png`, `results/per_dataset.csv`): on the medium hard
+where the gap is biggest (full numbers in `results/per_dataset.csv`): on the medium hard
 datasets, where the search ends up between 0.85 and 0.95 AUC, tabpfn is about 0.02 ahead.
 On the easy ones (search above 0.99) there is nothing left to win. The gap is also smaller
 on mostly categorical data (0.004 vs 0.012 on numeric). With 35 datasets these are
 tendencies, not more. kc2 and credit-g were in my thesis experiments too: a tie on kc2,
 tabpfn slightly ahead on credit-g.
+
+![AUC gap between TabPFN and best search across all 35 datasets](results/gap.png)
 
 40 random configs is a small search, so I also ran 200 configs, once random and once with
 SMAC (cold and warm started). It doesn't change much: random 0.904, SMAC 0.903, SMAC warm
